@@ -1,4 +1,4 @@
-With wzmach's UinputAction you send raw keyboard events. Raw keyboard events are not letters, they are key codes, but for convenience they have names. Their names are tied to some legace QWERTY layout similar to what a creator of vim had. It mostly corresponds to a stadard ANSI QWERTY layout, except in code ordering:
+With wzmach's UinputAction you send raw keyboard events. Raw keyboard events are not letters, they are key codes, but for convenience they have names. Their names are tied to some legace QWERTY layout similar to what the creator of vi had. It mostly corresponds to a stadard ANSI QWERTY layout, except in code ordering:
 
 ```
 Esc    F1 F2 F3 F4    F5 F6 F7 F8    F9 F10 F11 F12                   SysRq  ScrollLock      NumLock    F13 F19 LineFeed
